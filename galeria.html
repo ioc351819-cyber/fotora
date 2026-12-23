@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101820">
+  <meta name="description" content="FOTORA — Seu evento, por todos os olhares. Reúna as fotos dos seus convidados em uma galeria única.">
+  <title>Galeria | FOTORA</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="app">
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="logo">FOTO<span>RA.</span></a>
+
+      <div class="nav-actions">
+        <a href="upload.html" class="app-link">Enviar</a>
+        <a href="galeria.html" class="app-link" aria-current="page">Galeria</a>
+        <button class="app-link" id="sair">Sair</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+  <div class="view" id="v-galeria">
+    <h2>Sua galeria</h2>
+    <p class="sub" id="count"></p>
+    <div class="empty" id="empty"><p>Sua galeria ainda está vazia.</p><a href="upload.html" class="btn btn-dark">Enviar primeiro vídeo</a></div>
+    <div class="gallery" id="gallery"></div>
+  </div>
+  </main>
+
+<script src="js/auth.js"></script>
+<script src="js/db.js"></script>
+<script src="js/galeria.js"></script>
+</body>
+</html>

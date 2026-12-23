@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101820">
+  <meta name="description" content="FOTORA — Seu evento, por todos os olhares. Reúna as fotos dos seus convidados em uma galeria única.">
+  <title>Entrar | FOTORA</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="app">
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="logo">FOTO<span>RA.</span></a>
+
+      <div class="nav-actions">
+      </div>
+    </div>
+  </header>
+
+  <main>
+  <div class="view" id="v-entrar">
+    <div class="login-box">
+      <div class="login-art" aria-hidden="true"><div class="photo"></div><div class="photo"></div><div class="photo"></div><div class="photo"></div></div>
+      <form class="login-form" id="loginForm">
+        <h2>Entre na sua galeria</h2>
+        <p class="sub">Envie seu vídeo e reveja os momentos do evento.</p>
+        <label for="email">E-mail</label><input id="email" type="email" autocomplete="email" required>
+        <label for="senha">Senha</label><input id="senha" type="password" autocomplete="current-password" minlength="6" required>
+        <button class="btn btn-dark full">Entrar</button>
+      </form>
+    </div>
+  </div>
+  </main>
+
+<script src="js/login.js"></script>
+</body>
+</html>

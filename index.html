@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101820">
+  <meta name="description" content="FOTORA — Seu evento, por todos os olhares. Reúna as fotos dos seus convidados em uma galeria única.">
+  <title>FOTORA — Seu evento, por todos os olhares</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="logo">FOTO<span>RA.</span></a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#recursos">Recursos</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#planos">Planos</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="login.html" class="login">Entrar</a>
+        <a href="upload.html" class="app-link" hidden>Enviar</a>
+        <a href="galeria.html" class="app-link" hidden>Galeria</a>
+        <button class="app-link" id="sair" hidden>Sair</button>
+        <a href="#planos" class="btn btn-dark">Começar agora</a>
+        <button class="menu-button" id="menuButton" aria-label="Abrir menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="container hero-grid">
+
+        <div>
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            Cada momento merece ser lembrado
+          </div>
+
+          <h1>Seu evento,<br>por todos os <span>olhares.</span></h1>
+
+          <p class="hero-description">
+            Reúna as fotos dos seus convidados em um só lugar.
+            Com um simples QR Code, todos podem compartilhar
+            momentos especiais sem precisar instalar aplicativos.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#planos" class="btn btn-dark">Criar meu evento ↗</a>
+            <a href="#como-funciona" class="btn btn-mint">Conhecer a FOTORA</a>
+          </div>
+
+          <p class="hero-note">
+            Sem aplicativo para os convidados. Simples, rápido e especial.
+          </p>
+        </div>
+
+        <div class="hero-visual">
+          <div class="photo-grid">
+            <div class="photo"></div>
+            <div class="photo"></div>
+            <div class="photo"></div>
+            <div class="photo"></div>
+          </div>
+
+          <div class="floating-card">
+            <div class="qr-icon">▦</div>
+            <div>
+              <strong>Um QR Code. Muitas memórias.</strong>
+              <small>Todos os olhares em uma galeria.</small>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <div class="trust">
+      <div class="container">
+        <p>Feita para celebrar todos os momentos</p>
+        <div class="trust-list">
+          <span>Casamentos</span>
+          <span>Aniversários</span>
+          <span>15 anos</span>
+          <span>Formaturas</span>
+          <span>Eventos corporativos</span>
+        </div>
+      </div>
+    </div>
+
+    <section class="section" id="recursos">
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="eyebrow">Uma nova forma de compartilhar</div>
+          <h2>As memórias do seu evento em um só lugar.</h2>
+          <p>
+            Uma experiência simples para quem organiza e prática
+            para quem participa.
+          </p>
+        </div>
+
+        <div class="features-grid">
+
+          <article class="feature-card">
+            <div class="feature-icon">▦</div>
+            <h3>QR Code exclusivo</h3>
+            <p>Crie um código exclusivo para seu evento e compartilhe com todos os convidados.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">📸</div>
+            <h3>Envio sem aplicativo</h3>
+            <p>Seus convidados escaneiam o código e enviam fotos diretamente pelo navegador.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🖼️</div>
+            <h3>Galeria organizada</h3>
+            <p>Tenha as fotografias reunidas em uma galeria digital dedicada ao seu evento.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🔒</div>
+            <h3>Controle de privacidade</h3>
+            <p>Escolha se a galeria será privada ou compartilhada, conforme as configurações disponíveis.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">✓</div>
+            <h3>Aprovação de fotos</h3>
+            <p>Revise as imagens recebidas antes de permitir que apareçam na galeria compartilhada.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">⬇</div>
+            <h3>Download das memórias</h3>
+            <p>Consulte e baixe as fotografias disponíveis para guardar os melhores momentos.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section how" id="como-funciona">
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="eyebrow">É mais simples do que parece</div>
+          <h2>Três passos para reunir todas as memórias.</h2>
+          <p>Você organiza. Seus convidados participam. A FOTORA reúne tudo.</p>
+        </div>
+
+        <div class="steps">
+
+          <article class="step">
+            <div class="step-number">01 — ORGANIZE</div>
+            <h3>Crie seu evento</h3>
+            <p>Escolha um plano e configure a página do seu evento na FOTORA.</p>
+          </article>
+
+          <article class="step">
+            <div class="step-number">02 — COMPARTILHE</div>
+            <h3>Distribua seu QR Code</h3>
+            <p>Coloque o código nas mesas, convites, painéis ou onde seus convidados possam encontrá-lo.</p>
+          </article>
+
+          <article class="step">
+            <div class="step-number">03 — REVIVA</div>
+            <h3>Reúna suas fotografias</h3>
+            <p>Receba os registros dos convidados, revise as imagens e acesse sua galeria.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="planos">
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="eyebrow">Escolha sua experiência</div>
+          <h2>Um plano para cada celebração.</h2>
+          <p>Escolha a opção que combina com o tamanho do seu evento.</p>
+        </div>
+
+        <div class="plans-grid">
+
+          <article class="plan">
+            <div class="plan-label">ESSENCIAL</div>
+            <h3>START</h3>
+            <p class="plan-description">Para celebrações mais intimistas.</p>
+
+            <div class="price">R$ 49,90 <small>/ evento</small></div>
+
+            <ul>
+              <li>Até 150 fotos</li>
+              <li>QR Code exclusivo</li>
+              <li>Galeria privada</li>
+              <li>30 dias de armazenamento</li>
+            </ul>
+
+            <a href="#acesso" class="btn btn-dark">Escolher START</a>
+          </article>
+
+          <article class="plan featured">
+            <span class="popular">MAIS ESCOLHIDO</span>
+            <div class="plan-label">EXPERIÊNCIA COMPLETA</div>
+            <h3>PLUS</h3>
+            <p class="plan-description">Para quem quer guardar ainda mais momentos.</p>
+
+            <div class="price">R$ 79,90 <small>/ evento</small></div>
+
+            <ul>
+              <li>Até 500 fotos</li>
+              <li>QR Code exclusivo</li>
+              <li>Página personalizada</li>
+              <li>Galeria privada</li>
+              <li>Download das fotos</li>
+              <li>90 dias de armazenamento</li>
+            </ul>
+
+            <a href="#acesso" class="btn btn-mint">Escolher PLUS</a>
+          </article>
+
+          <article class="plan">
+            <div class="plan-label">EXPERIÊNCIA PREMIUM</div>
+            <h3>PREMIUM</h3>
+            <p class="plan-description">Para grandes eventos e grandes memórias.</p>
+
+            <div class="price">R$ 119,90 <small>/ evento</small></div>
+
+            <ul>
+              <li>Até 1.500 fotos</li>
+              <li>QR Code exclusivo</li>
+              <li>Personalização completa</li>
+              <li>Galeria privada</li>
+              <li>Mensagens dos convidados</li>
+              <li>Download completo</li>
+              <li>180 dias de armazenamento</li>
+            </ul>
+
+            <a href="#acesso" class="btn btn-dark">Escolher PREMIUM</a>
+          </article>
+
+        </div>
+
+        <p class="plan-disclaimer">
+          Valores e condições apresentados como proposta comercial.
+          A contratação e o pagamento online ainda precisam ser integrados.
+        </p>
+
+      </div>
+    </section>
+
+    <section class="cta" id="acesso">
+      <div class="container">
+        <div class="cta-box">
+          <div class="eyebrow">O próximo capítulo começa aqui</div>
+          <h2>Seu evento merece ser lembrado.</h2>
+          <p>Reúna diferentes perspectivas e transforme momentos em memórias.</p>
+          <a href="mailto:contato@fotora.com.br" class="btn btn-dark">
+            Fale com a FOTORA ↗
+          </a>
+          <p style="font-size:10px;margin-top:15px;margin-bottom:0">
+            Área de cadastro e contratação online em desenvolvimento.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="duvidas">
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="eyebrow">Perguntas frequentes</div>
+          <h2>Tudo o que você precisa saber.</h2>
+          <p>Entenda como funciona a experiência FOTORA.</p>
+        </div>
+
+        <div class="faq-list">
+
+          <div class="faq-item">
+            <button class="faq-question">
+              Os convidados precisam baixar algum aplicativo?
+              <span class="faq-symbol">+</span>
+            </button>
+            <div class="faq-answer">
+              Não. A proposta é que os convidados escaneiem o QR Code
+              e enviem as fotografias pelo navegador do celular.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              Posso escolher quem vê as fotografias?
+              <span class="faq-symbol">+</span>
+            </button>
+            <div class="faq-answer">
+              Sim. A proposta da plataforma permite que o organizador
+              escolha entre uma galeria privada e uma galeria compartilhada.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              As fotografias aparecem imediatamente?
+              <span class="faq-symbol">+</span>
+            </button>
+            <div class="faq-answer">
+              As imagens podem passar por aprovação do organizador
+              antes de serem exibidas na galeria compartilhada.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              Por quanto tempo minha galeria fica disponível?
+              <span class="faq-symbol">+</span>
+            </button>
+            <div class="faq-answer">
+              O período depende do plano escolhido: 30 dias no START,
+              90 dias no PLUS e 180 dias no PREMIUM.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              Posso baixar minhas fotografias?
+              <span class="faq-symbol">+</span>
+            </button>
+            <div class="faq-answer">
+              O download está previsto nos planos PLUS e PREMIUM,
+              conforme os recursos de cada plano.
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+
+      <div class="footer-top">
+
+        <div class="footer-brand">
+          <a href="#" class="logo">FOTO<span>RA.</span></a>
+          <p>Seu evento, por todos os olhares. Uma nova maneira de reunir e preservar momentos especiais.</p>
+        </div>
+
+        <div class="footer-links">
+
+          <div class="footer-column">
+            <strong>Plataforma</strong>
+            <a href="#recursos">Recursos</a>
+            <a href="#como-funciona">Como funciona</a>
+            <a href="#planos">Planos</a>
+          </div>
+
+          <div class="footer-column">
+            <strong>Ajuda</strong>
+            <a href="#duvidas">Perguntas frequentes</a>
+            <a href="mailto:contato@fotora.com.br">Contato</a>
+          </div>
+
+          <div class="footer-column">
+            <strong>Institucional</strong>
+            <a href="index.html">Sobre a FOTORA</a>
+            <a href="#duvidas">Privacidade</a>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 FOTORA. Todos os direitos reservados.</span>
+        <span>Seu evento, por todos os olhares.</span>
+      </div>
+
+    </div>
+  </footer>
+<script src="js/home.js"></script>
+</body>
+</html>
